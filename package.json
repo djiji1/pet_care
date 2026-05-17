@@ -1,0 +1,22 @@
+{
+  "name": "pet-care",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/next-wasm.mjs dev",
+    "build": "node scripts/next-wasm.mjs build",
+    "start": "node scripts/next-wasm.mjs start"
+  },
+  "dependencies": {
+    "next": "16.2.4",
+    "react": "19.2.5",
+    "react-dom": "19.2.5"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@next/swc-wasm-nodejs": "16.2.4",
+    "typescript": "5.9.3"
+  }
+}
